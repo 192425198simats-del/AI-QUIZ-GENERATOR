@@ -1,0 +1,11 @@
+flask
+flask-cors
+transformers
+torch
+sentencepiece
+pyPDF2
+python-docx
+python-pptx
+python-dotenv
+numpy
+scikit-learn
